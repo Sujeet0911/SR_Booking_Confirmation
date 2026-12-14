@@ -1,0 +1,500 @@
+Booking_ID,Booking_Date,Journey_Date,Train_No,Train_Name,Source,Destination,Region,Class_Code,Quota,Booking_Status
+SR261003717,2026-02-24,2026-03-02,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,3A,General,Confirmed
+SR261003718,2026-01-18,2026-03-02,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,SL,General,Confirmed
+SR261003719,2026-01-20,2026-03-02,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,3A,General,Confirmed
+SR261003720,2026-02-10,2026-03-02,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,2A,General,Confirmed
+SR261003721,2026-01-09,2026-03-02,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,SL,General,Confirmed
+SR261003722,2026-01-02,2026-03-02,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,3A,Ladies,Confirmed
+SR261003723,2026-02-08,2026-03-02,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,2A,General,Confirmed
+SR261003724,2026-01-04,2026-03-02,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,2A,General,RAC
+SR261003725,2026-01-31,2026-03-02,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,Ladies,WL
+SR261003726,2026-01-30,2026-03-02,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,CC,General,Cancelled
+SR261003727,2026-02-19,2026-03-02,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,3A,General,WL
+SR261003728,2026-02-10,2026-03-02,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,3A,General,Confirmed
+SR261003729,2026-01-26,2026-03-02,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,SL,Ladies,Cancelled
+SR261003730,2026-02-02,2026-03-02,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,3A,General,Confirmed
+SR261003731,2026-01-03,2026-03-02,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261003732,2026-02-28,2026-03-02,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,CC,Tatkal,Cancelled
+SR261003733,2026-02-24,2026-03-02,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,SL,General,RAC
+SR261003734,2026-01-03,2026-03-02,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,3A,Ladies,Confirmed
+SR261003735,2026-02-02,2026-03-02,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,General,Confirmed
+SR261003736,2026-02-28,2026-03-02,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,3A,Tatkal,Confirmed
+SR261003737,2026-02-05,2026-03-02,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,SL,General,RAC
+SR261003738,2026-02-13,2026-03-02,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,2A,General,WL
+SR261003739,2026-01-05,2026-03-02,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261003740,2026-02-06,2026-03-02,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,General,Confirmed
+SR261003741,2026-01-26,2026-03-02,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,SL,Ladies,WL
+SR261003742,2026-02-18,2026-03-02,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,General,RAC
+SR261003743,2026-01-23,2026-03-02,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,SL,General,WL
+SR261003744,2026-01-27,2026-03-02,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,SL,General,Confirmed
+SR261003745,2026-02-03,2026-03-02,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,2A,Ladies,RAC
+SR261003746,2026-02-03,2026-03-02,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,2A,Ladies,WL
+SR261003747,2026-01-19,2026-03-02,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,SL,General,Confirmed
+SR261003748,2026-01-13,2026-03-02,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,General,RAC
+SR261003749,2026-02-07,2026-03-02,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,2A,General,RAC
+SR261003750,2026-01-07,2026-03-02,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,2A,General,Confirmed
+SR261003751,2026-02-28,2026-03-02,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,3A,Tatkal,RAC
+SR261003752,2026-02-01,2026-03-02,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,3A,General,Confirmed
+SR261003753,2026-02-16,2026-03-02,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,CC,General,Confirmed
+SR261003754,2026-01-09,2026-03-02,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,General,WL
+SR261003755,2026-02-16,2026-03-02,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,2A,General,Confirmed
+SR261003756,2026-02-28,2026-03-02,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,SL,Tatkal,Confirmed
+SR261003757,2026-03-02,2026-03-02,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,3A,General,Confirmed
+SR261003758,2026-01-04,2026-03-02,12631,Nellai Superfast Express,Chennai Egmore,  tirunelveli ,Tamil Nadu,2A,General,RAC
+SR261003759,2026-02-02,2026-03-02,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,3A,General,WL
+SR261003760,2026-01-14,2026-03-02,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,3A,General,WL
+SR261003761,2026-02-12,2026-03-02,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,3A,General,Confirmed
+SR261003762,2026-02-23,2026-03-02,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,General,Confirmed
+SR261003763,2026-02-07,2026-03-02,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,2A,General,Cancelled
+SR261003764,2026-03-01,2026-03-02,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,3A,Tatkal,Cancelled
+SR261003765,2026-02-27,2026-03-02,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,2A,General,WL
+SR261003766,2026-02-13,2026-03-02,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,SL,Ladies,Confirmed
+SR261003767,2026-02-04,2026-03-02,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,3A,General,WL
+SR261003768,2026-02-16,2026-03-02,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,CC,General,WL
+SR261003769,2026-01-30,2026-03-02,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,3A,General,RAC
+SR261003770,2026-01-07,2026-03-02,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,WL
+SR261003771,2026-02-28,2026-03-02,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,Tatkal,Confirmed
+SR261003772,2026-03-02,2026-03-02,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,3A,Tatkal,WL
+SR261003773,2026-02-28,2026-03-02,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,3A,General,WL
+SR261003774,2026-03-01,2026-03-02,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,2A,Tatkal,WL
+SR261003775,2026-02-05,2026-03-02,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,2A,General,Confirmed
+SR261003776,2026-02-28,2026-03-02,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,CC,Tatkal,WL
+SR261003777,2026-02-28,2026-03-02,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,3A,Tatkal,Confirmed
+SR261003778,2026-01-12,2026-03-02,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,3A,General,RAC
+SR261003779,2026-03-01,2026-03-02,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,SL,Tatkal,Cancelled
+SR261003780,2026-01-09,2026-03-02,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,3A,General,Confirmed
+SR261003781,2026-01-11,2026-03-02,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,SL,General,Confirmed
+SR261003782,2026-01-07,2026-03-02,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,3A,General,WL
+SR261003783,2026-01-25,2026-03-02,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,SL,General,RAC
+SR261003784,2026-01-10,2026-03-02,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,3A,General,Confirmed
+SR261003785,2026-03-02,2026-03-02,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,3A,Tatkal,Confirmed
+SR261003786,2026-02-28,2026-03-02,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,SL,Tatkal,Confirmed
+SR261003787,2026-01-06,2026-03-02,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,SL,General,Confirmed
+SR261003788,2026-01-25,2026-03-02,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,SL,General,WL
+SR261003789,2026-01-20,2026-03-02,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,2A,Ladies,Confirmed
+SR261003790,2026-03-01,2026-03-02,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,3A,Tatkal,Confirmed
+SR261003791,2026-02-26,2026-03-02,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,SL,General,RAC
+SR261003792,2026-02-11,2026-03-03,12693,Pearl City Superfast Express,Chennai Egmore,  thoothukudi ,Tamil Nadu,2A,General,Confirmed
+SR261003793,2026-02-04,2026-03-03,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,2A,General,RAC
+SR261003794,2026-01-05,2026-03-03,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,2A,general,WL
+SR261003795,2026-01-21,2026-03-03,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,Ladies,Confirmed
+SR261003796,2026-02-19,2026-03-03,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,2A,general,WL
+SR261003797,2026-01-12,2026-03-03,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,General,Confirmed
+SR261003798,2026-03-01,2026-03-03,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,2A,Tatkal,WL
+SR261003799,2026-01-02,2026-03-03,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,2A,General,WL
+SR261003800,2026-02-15,2026-03-03,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,CC,General,WL
+SR261003801,2026-01-26,2026-03-03,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,General,Confirmed
+SR261003802,2026-01-26,2026-03-03,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,2A,General,Confirmed
+SR261003803,2026-01-24,2026-03-03,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261003804,2026-01-16,2026-03-03,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,2A,General,RAC
+SR261003805,2026-01-27,2026-03-03,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,General,Cancelled
+SR261003806,2026-01-28,2026-03-03,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261003807,2026-03-03,2026-03-03,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,Tatkal,WL
+SR261003808,2026-01-16,2026-03-03,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,SL,General,WL
+SR261003809,2026-02-04,2026-03-03,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,General,Confirmed
+SR261003810,2026-01-02,2026-03-03,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,General,Cancelled
+SR261003811,2026-02-16,2026-03-03,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261003812,2026-01-08,2026-03-03,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,3A,General,Confirmed
+SR261003813,2026-01-04,2026-03-03,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261003814,2026-02-06,2026-03-03,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,3A,Ladies,WL
+SR261003815,2026-03-01,2026-03-03,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,CC,Tatkal,Confirmed
+SR261003816,2026-03-02,2026-03-03,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,SL,General,RAC
+SR261003817,2026-01-07,2026-03-03,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,SL,General,Confirmed
+SR261003818,2026-03-02,2026-03-03,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,2A,Tatkal,Confirmed
+SR261003819,2026-03-03,2026-03-03,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,2A,Tatkal,WL
+SR261003820,2026-01-18,2026-03-03,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,General,RAC
+SR261003821,2026-02-01,2026-03-03,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,Ladies,Confirmed
+SR261003822,2026-01-20,2026-03-03,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,General,Confirmed
+SR261003823,2026-01-13,2026-03-03,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,General,Confirmed
+SR261003824,2026-02-02,2026-03-03,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,Ladies,Cancelled
+SR261003825,2026-03-02,2026-03-03,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,SL,Tatkal,Confirmed
+SR261003826,2026-02-22,2026-03-03,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,SL,General,Confirmed
+SR261003827,2026-02-16,2026-03-03,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,SL,Ladies,WL
+SR261003828,2026-02-23,2026-03-03,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261003829,2026-02-21,2026-03-03,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,WL
+SR261003830,2026-01-03,2026-03-03,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,2A,Ladies,Cancelled
+SR261003831,2026-02-22,2026-03-03,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,General,Confirmed
+SR261003832,2026-01-30,2026-03-03,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,3A,General,Confirmed
+SR261003833,2026-03-03,2026-03-03,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,SL,Tatkal,Confirmed
+SR261003834,2026-02-18,2026-03-03,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,3A,General,Confirmed
+SR261003835,2026-01-09,2026-03-03,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,General,Confirmed
+SR261003836,2026-01-26,2026-03-03,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,2A,Ladies,Confirmed
+SR261003837,2026-02-15,2026-03-03,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261003838,2026-03-03,2026-03-03,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,2A,Tatkal,RAC
+SR261003839,2026-01-04,2026-03-03,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,SL,General,Confirmed
+SR261003840,2026-03-01,2026-03-03,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,3A,Tatkal,WL
+SR261003841,2026-02-16,2026-03-03,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,3A,Ladies,Confirmed
+SR261003842,2026-01-14,2026-03-03,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,3A,General,WL
+SR261003843,2026-03-03,2026-03-04,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,Tatkal,Confirmed
+SR261003844,2026-02-05,2026-03-04,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,General,Confirmed
+SR261003845,2026-01-17,2026-03-04,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,General,Confirmed
+SR261003846,2026-02-28,2026-03-04,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,3A,General,Confirmed
+SR261003847,2026-02-09,2026-03-04,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,3A,General,Confirmed
+SR261003848,2026-01-19,2026-03-04,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,SL,Ladies,Confirmed
+SR261003849,2026-01-07,2026-03-04,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261003850,2026-03-03,2026-03-04,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,SL,Tatkal,WL
+SR261003851,2026-03-02,2026-03-04,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,2A,Tatkal,Confirmed
+SR261003852,2026-01-26,2026-03-04,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,RAC
+SR261003853,2026-01-12,2026-03-04,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,  chennai central ,Tamil Nadu,CC,General,Cancelled
+SR261003854,2026-01-03,2026-03-04,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,General,Confirmed
+SR261003855,2026-03-03,2026-03-04,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,Tatkal,RAC
+SR261003856,2026-03-04,2026-03-04,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,3A,Tatkal,Confirmed
+SR261003857,2026-03-04,2026-03-04,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,SL,General,Confirmed
+SR261003858,2026-01-09,2026-03-04,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,3A,Ladies,Confirmed
+SR261003859,2026-03-02,2026-03-04,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,SL,General,Cancelled
+SR261003860,2026-01-14,2026-03-04,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,SL,Ladies,Confirmed
+SR261003861,2026-03-02,2026-03-04,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,3A,Tatkal,Confirmed
+SR261003862,2026-01-23,2026-03-04,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,General,Confirmed
+SR261003863,2026-03-03,2026-03-04,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,2A,Tatkal,Confirmed
+SR261003864,2026-02-25,2026-03-04,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,SL,General,WL
+SR261003865,2026-03-04,2026-03-04,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,3A,Tatkal,Confirmed
+SR261003866,2026-01-24,2026-03-04,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,Ladies,RAC
+SR261003867,2026-03-03,2026-03-04,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,2A,Tatkal,Confirmed
+SR261003868,2026-02-10,2026-03-04,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,SL,Ladies,Confirmed
+SR261003869,2026-01-06,2026-03-04,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,3A,General,Confirmed
+SR261003870,2026-01-29,2026-03-04,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,ladies,Confirmed
+SR261003871,2026-02-04,2026-03-04,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,Ladies,WL
+SR261003872,2026-03-04,2026-03-04,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,SL,Ladies,Confirmed
+SR261003873,2026-01-10,2026-03-04,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,SL,General,Confirmed
+SR261003874,2026-01-22,2026-03-04,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,3A,General,WL
+SR261003875,2026-01-30,2026-03-04,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,3A,General,WL
+SR261003876,2026-01-14,2026-03-04,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,3A,General,RAC
+SR261003877,2026-03-03,2026-03-04,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,Tatkal,Confirmed
+SR261003878,2026-02-24,2026-03-04,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,SL,General,Confirmed
+SR261003879,2026-03-02,2026-03-04,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,Tatkal,Cancelled
+SR261003880,2026-03-04,2026-03-04,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,2A,Tatkal,WL
+SR261003881,2026-02-28,2026-03-04,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,General,Confirmed
+SR261003882,2026-03-02,2026-03-04,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,General,Confirmed
+SR261003883,2026-03-03,2026-03-04,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,2A,Tatkal,Confirmed
+SR261003884,2026-03-03,2026-03-04,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,3A,Tatkal,WL
+SR261003885,2026-03-03,2026-03-04,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,SL,General,Confirmed
+SR261003886,2026-01-05,2026-03-04,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,2A,General,Confirmed
+SR261003887,2026-02-21,2026-03-04,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,SL,General,Confirmed
+SR261003888,2026-03-03,2026-03-04,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,2A,Tatkal,WL
+SR261003889,2026-01-13,2026-03-04,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,3A,General,Confirmed
+SR261003890,2026-03-02,2026-03-04,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,2A,General,Confirmed
+SR261003891,2026-01-24,2026-03-04,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,SL,General,Confirmed
+SR261003892,2026-01-21,2026-03-04,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,2A,General,Confirmed
+SR261003893,2026-01-29,2026-03-05,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,2A,Ladies,Confirmed
+SR261003894,2026-03-04,2026-03-05,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,2A,Tatkal,Confirmed
+SR261003895,2026-02-23,2026-03-05,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,General,Confirmed
+SR261003896,2026-02-23,2026-03-05,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,SL,General,WL
+SR261003897,2026-03-04,2026-03-05,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,2A,Tatkal,WL
+SR261003898,2026-03-04,2026-03-05,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,Tatkal,WL
+SR261003899,2026-03-05,2026-03-05,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,SL,Tatkal,Confirmed
+SR261003900,2026-03-05,2026-03-05,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,3A,Tatkal,Confirmed
+SR261003901,2026-01-16,2026-03-05,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,3A,General,Confirmed
+SR261003902,2026-03-05,2026-03-05,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,Tatkal,WL
+SR261003903,2026-02-01,2026-03-05,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,1A,General,WL
+SR261003904,2026-01-10,2026-03-05,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,3A,Ladies,Confirmed
+SR261003905,2026-03-04,2026-03-05,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,Tatkal,WL
+SR261003906,2026-03-04,2026-03-05,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,3A,Tatkal,Cancelled
+SR261003907,2026-01-27,2026-03-05,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,1A,General,RAC
+SR261003908,2026-02-27,2026-03-05,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,General,Confirmed
+SR261003909,2026-03-04,2026-03-05,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,SL,Tatkal,Confirmed
+SR261003910,2026-02-06,2026-03-05,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,General,Confirmed
+SR261003911,2026-03-05,2026-03-05,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,General,Confirmed
+SR261003912,2026-02-12,2026-03-05,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,2A,General,Confirmed
+SR261003913,2026-02-08,2026-03-05,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,3A,General,RAC
+SR261003914,2026-03-05,2026-03-05,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,3A,Tatkal,Confirmed
+SR261003915,2026-02-03,2026-03-05,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,General,RAC
+SR261003916,2026-02-15,2026-03-05,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,CC,Ladies,Confirmed
+SR261003917,2026-01-08,2026-03-05,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,CC,General,RAC
+SR261003918,2026-01-19,2026-03-05,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,CC,General,Confirmed
+SR261003919,2026-03-05,2026-03-05,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,SL,tatkal,Confirmed
+SR261003920,2026-02-04,2026-03-05,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,Ladies,RAC
+SR261003921,2026-01-23,2026-03-05,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,General,RAC
+SR261003922,2026-03-03,2026-03-05,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,3A,Tatkal,Confirmed
+SR261003923,2026-02-09,2026-03-05,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,General,Cancelled
+SR261003924,2026-02-09,2026-03-05,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,3A,Ladies,Confirmed
+SR261003925,2026-03-04,2026-03-05,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,Tatkal,Cancelled
+SR261003926,2026-02-11,2026-03-05,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,General,WL
+SR261003927,2026-02-28,2026-03-05,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,3A,General,WL
+SR261003928,2026-02-22,2026-03-05,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,General,Confirmed
+SR261003929,2026-02-22,2026-03-05,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,2A,General,Cancelled
+SR261003930,2026-02-11,2026-03-05,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,3A,General,WL
+SR261003931,2026-02-22,2026-03-05,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,General,Confirmed
+SR261003932,2026-03-03,2026-03-05,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,3A,Tatkal,Confirmed
+SR261003933,2026-02-12,2026-03-05,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,SL,General,Confirmed
+SR261003934,2026-02-06,2026-03-05,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,CC,General,Confirmed
+SR261003935,2026-01-16,2026-03-05,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,CC,General,Confirmed
+SR261003936,2026-01-22,2026-03-05,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,2A,General,Confirmed
+SR261003937,2026-01-17,2026-03-05,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,SL,General,Confirmed
+SR261003938,2026-01-30,2026-03-05,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,SL,General,RAC
+SR261003939,2026-01-05,2026-03-05,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,3A,General,Confirmed
+SR261003940,2026-02-19,2026-03-05,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,Ladies,Confirmed
+SR261003941,2026-02-26,2026-03-05,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,2A,General,WL
+SR261003942,2026-02-28,2026-03-05,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,SL,General,Confirmed
+SR261003943,2026-02-25,2026-03-05,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,2A,General,Confirmed
+SR261003944,2026-03-03,2026-03-05,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,WL
+SR261003945,2026-01-13,2026-03-05,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,3A,General,Confirmed
+SR261003946,2026-01-25,2026-03-06,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,SL,General,WL
+SR261003947,2026-02-06,2026-03-06,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,Ladies,Confirmed
+SR261003948,2026-03-06,2026-03-06,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,CC,Tatkal,Confirmed
+SR261003949,2026-02-07,2026-03-06,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,General,Cancelled
+SR261003950,2026-02-23,2026-03-06,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,3A,General,WL
+SR261003951,2026-01-11,2026-03-06,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,SL,General,Confirmed
+SR261003952,2026-02-16,2026-03-06,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,SL,General,Confirmed
+SR261003953,2026-01-14,2026-03-06,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,3A,General,WL
+SR261003954,2026-01-25,2026-03-06,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,General,Confirmed
+SR261003955,2026-03-05,2026-03-06,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,Tatkal,WL
+SR261003956,2026-03-03,2026-03-06,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,2A,General,WL
+SR261003957,2026-01-30,2026-03-06,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,2A,Ladies,Confirmed
+SR261003958,2026-01-19,2026-03-06,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,2A,General,Confirmed
+SR261003959,2026-02-05,2026-03-06,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,3A,General,RAC
+SR261003960,2026-03-05,2026-03-06,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,Tatkal,RAC
+SR261003961,2026-01-11,2026-03-06,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,2A,General,Confirmed
+SR261003962,2026-03-06,2026-03-06,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,Tatkal,Confirmed
+SR261003963,2026-02-09,2026-03-06,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,SL,Ladies,Confirmed
+SR261003964,2026-01-22,2026-03-06,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,3A,General,WL
+SR261003965,2026-01-08,2026-03-06,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,2A,Ladies,Confirmed
+SR261003966,2026-03-05,2026-03-06,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,SL,Tatkal,WL
+SR261003967,2026-02-10,2026-03-06,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,General,WL
+SR261003968,2026-03-04,2026-03-06,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,3A,Tatkal,RAC
+SR261003969,2026-02-06,2026-03-06,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,SL,General,Confirmed
+SR261003970,2026-03-04,2026-03-06,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,SL,Tatkal,Confirmed
+SR261003971,2026-01-17,2026-03-06,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261003972,2026-03-06,2026-03-06,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,3A,Tatkal,WL
+SR261003973,2026-01-17,2026-03-06,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,SL,General,Confirmed
+SR261003974,2026-01-11,2026-03-06,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,SL,General,Confirmed
+SR261003975,2026-03-06,2026-03-06,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,3A,Tatkal,WL
+SR261003976,2026-01-17,2026-03-06,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,Ladies,Confirmed
+SR261003977,2026-03-05,2026-03-06,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,1A,General,Confirmed
+SR261003978,2026-02-09,2026-03-06,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,Ladies,Confirmed
+SR261003979,2026-01-22,2026-03-06,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,SL,General,WL
+SR261003980,2026-02-08,2026-03-06,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,WL
+SR261003981,2026-02-24,2026-03-06,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,2A,General,Confirmed
+SR261003982,2026-02-13,2026-03-06,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,CC,General,Confirmed
+SR261003983,2026-01-14,2026-03-06,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,3A,General,WL
+SR261003984,2026-03-06,2026-03-06,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,2A,Tatkal,WL
+SR261003985,2026-02-23,2026-03-06,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,3A,General,Confirmed
+SR261003986,2026-03-04,2026-03-06,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,3A,Tatkal,Confirmed
+SR261003987,2026-02-27,2026-03-06,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,WL
+SR261003988,2026-01-25,2026-03-06,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,WL
+SR261003989,2026-01-27,2026-03-06,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,General,WL
+SR261003990,2026-03-05,2026-03-06,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,2A,Tatkal,WL
+SR261003991,2026-01-17,2026-03-06,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,3A,General,WL
+SR261003992,2026-03-05,2026-03-06,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,Tatkal,Confirmed
+SR261003993,2026-01-11,2026-03-06,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,3A,General,Confirmed
+SR261003994,2026-03-04,2026-03-06,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,2A,Tatkal,RAC
+SR261003995,2026-01-19,2026-03-06,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,General,Confirmed
+SR261003996,2026-01-15,2026-03-06,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,SL,General,Confirmed
+SR261003997,2026-02-07,2026-03-06,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,3A,General,Confirmed
+SR261003998,2026-03-02,2026-03-06,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,WL
+SR261003999,2026-03-01,2026-03-06,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,SL,General,RAC
+SR261004000,2026-02-12,2026-03-06,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,Ladies,Confirmed
+SR261004001,2026-03-06,2026-03-06,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,2A,Tatkal,Confirmed
+SR261004002,2026-01-11,2026-03-06,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,WL
+SR261004003,2026-02-26,2026-03-06,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,3A,Ladies,WL
+SR261004004,2026-02-24,2026-03-06,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,General,WL
+SR261004005,2026-01-08,2026-03-06,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,3A,General,Confirmed
+SR261004006,2026-01-25,2026-03-06,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,CC,General,Confirmed
+SR261004007,2026-02-28,2026-03-06,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,SL,General,Confirmed
+SR261004008,2026-02-03,2026-03-06,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,3A,General,RAC
+SR261004009,2026-03-04,2026-03-06,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,2A,Tatkal,Confirmed
+SR261004010,2026-03-05,2026-03-06,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,SL,Tatkal,WL
+SR261004011,2026-03-06,2026-03-06,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,Tatkal,Confirmed
+SR261004012,2026-02-02,2026-03-06,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,SL,General,RAC
+SR261004013,2026-03-06,2026-03-06,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,2A,General,WL
+SR261004014,2026-03-04,2026-03-06,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,1A,Tatkal,Cancelled
+SR261004015,2026-03-06,2026-03-06,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,2A,Tatkal,Confirmed
+SR261004016,2026-03-02,2026-03-06,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,3A,General,WL
+SR261004017,2026-01-21,2026-03-06,12693,Pearl City Superfast Express,Chennai Egmore,  thoothukudi ,Tamil Nadu,SL,General,RAC
+SR261004018,2026-01-24,2026-03-06,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,3A,General,Confirmed
+SR261004019,2026-02-06,2026-03-06,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,3A,Ladies,WL
+SR261004020,2026-01-19,2026-03-06,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,2A,General,Cancelled
+SR261004021,2026-03-04,2026-03-06,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,SL,tatkal,Cancelled
+SR261004022,2026-01-19,2026-03-06,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,General,RAC
+SR261004023,2026-03-06,2026-03-06,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,3A,Tatkal,Confirmed
+SR261004024,2026-01-06,2026-03-06,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,3A,General,Cancelled
+SR261004025,2026-02-28,2026-03-06,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,CC,Ladies,Confirmed
+SR261004026,2026-03-06,2026-03-07,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,SL,Tatkal,Confirmed
+SR261004027,2026-02-24,2026-03-07,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,3A,General,RAC
+SR261004028,2026-03-01,2026-03-07,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,SL,General,Confirmed
+SR261004029,2026-01-25,2026-03-07,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,SL,General,Cancelled
+SR261004030,2026-03-02,2026-03-07,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,3A,General,WL
+SR261004031,2026-03-03,2026-03-07,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,2A,General,WL
+SR261004032,2026-02-21,2026-03-07,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261004033,2026-01-13,2026-03-07,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,CC,Ladies,Confirmed
+SR261004034,2026-02-28,2026-03-07,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,2A,General,WL
+SR261004035,2026-03-05,2026-03-07,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,2A,Tatkal,WL
+SR261004036,2026-03-03,2026-03-07,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,SL,Ladies,WL
+SR261004037,2026-01-26,2026-03-07,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,General,Confirmed
+SR261004038,2026-02-12,2026-03-07,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,2A,Ladies,Confirmed
+SR261004039,2026-01-11,2026-03-07,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,3A,General,Confirmed
+SR261004040,2026-02-16,2026-03-07,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,Ladies,WL
+SR261004041,2026-01-07,2026-03-07,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,General,Confirmed
+SR261004042,2026-01-16,2026-03-07,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,2A,General,Confirmed
+SR261004043,2026-02-12,2026-03-07,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,2A,General,Confirmed
+SR261004044,2026-02-11,2026-03-07,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,SL,General,Confirmed
+SR261004045,2026-02-28,2026-03-07,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,2A,General,Confirmed
+SR261004046,2026-02-05,2026-03-07,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,CC,Ladies,Confirmed
+SR261004047,2026-02-20,2026-03-07,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,2A,General,Confirmed
+SR261004048,2026-02-08,2026-03-07,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,General,WL
+SR261004049,2026-03-06,2026-03-07,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,3A,Tatkal,Confirmed
+SR261004050,2026-01-23,2026-03-07,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,2A,General,Confirmed
+SR261004051,2026-02-24,2026-03-07,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,3A,General,WL
+SR261004052,2026-01-13,2026-03-07,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,General,Confirmed
+SR261004053,2026-02-25,2026-03-07,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,General,Confirmed
+SR261004054,2026-02-11,2026-03-07,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,3A,General,RAC
+SR261004055,2026-01-12,2026-03-07,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,General,Cancelled
+SR261004056,2026-03-05,2026-03-07,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,SL,Tatkal,Confirmed
+SR261004057,2026-01-11,2026-03-07,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,  thiruvananthapuram ,Kerala,3A,General,Cancelled
+SR261004058,2026-03-02,2026-03-07,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,2A,General,Confirmed
+SR261004059,2026-03-05,2026-03-07,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,Tatkal,WL
+SR261004060,2026-02-14,2026-03-07,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,SL,General,RAC
+SR261004061,2026-03-05,2026-03-07,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,3A,General,Confirmed
+SR261004062,2026-02-28,2026-03-07,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,General,Confirmed
+SR261004063,2026-02-03,2026-03-07,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,3A,General,Confirmed
+SR261004064,2026-03-06,2026-03-07,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,2A,Tatkal,Confirmed
+SR261004065,2026-02-21,2026-03-07,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,3A,General,WL
+SR261004066,2026-01-17,2026-03-07,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,SL,General,Cancelled
+SR261004067,2026-03-07,2026-03-07,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,SL,General,RAC
+SR261004068,2026-01-25,2026-03-07,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,3A,General,RAC
+SR261004069,2026-02-09,2026-03-07,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,2A,General,WL
+SR261004070,2026-03-05,2026-03-07,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,Tatkal,WL
+SR261004071,2026-02-07,2026-03-07,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,3A,General,RAC
+SR261004072,2026-02-02,2026-03-07,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,2A,General,Cancelled
+SR261004073,2026-02-08,2026-03-07,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,SL,General,wl
+SR261004074,2026-01-10,2026-03-07,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,General,RAC
+SR261004075,2026-02-08,2026-03-07,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,3A,General,Confirmed
+SR261004076,2026-03-06,2026-03-07,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,SL,Tatkal,Cancelled
+SR261004077,2026-02-10,2026-03-07,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,3A,General,Confirmed
+SR261004078,2026-03-07,2026-03-07,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,3A,Tatkal,Confirmed
+SR261004079,2026-03-07,2026-03-07,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,3A,Tatkal,Cancelled
+SR261004080,2026-03-05,2026-03-07,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,Tatkal,WL
+SR261004081,2026-03-05,2026-03-07,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,SL,General,Confirmed
+SR261004082,2026-02-02,2026-03-07,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,2A,General,Confirmed
+SR261004083,2026-01-07,2026-03-07,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,3A,General,Cancelled
+SR261004084,2026-01-06,2026-03-07,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,CC,General,Confirmed
+SR261004085,2026-02-06,2026-03-07,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,CC,General,Confirmed
+SR261004086,2026-02-06,2026-03-07,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,General,Confirmed
+SR261004087,2026-03-07,2026-03-07,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,3A,General,RAC
+SR261004088,2026-01-06,2026-03-07,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,3A,General,Confirmed
+SR261004089,2026-01-23,2026-03-07,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,SL,General,WL
+SR261004090,2026-03-07,2026-03-07,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,3A,Tatkal,Confirmed
+SR261004091,2026-01-25,2026-03-07,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,3A,Ladies,Cancelled
+SR261004092,2026-03-06,2026-03-07,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,2A,General,Confirmed
+SR261004093,2026-02-11,2026-03-07,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,SL,General,Cancelled
+SR261004094,2026-01-07,2026-03-07,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,SL,General,Confirmed
+SR261004095,2026-01-29,2026-03-07,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,2A,General,RAC
+SR261004096,2026-03-06,2026-03-07,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,3A,Tatkal,WL
+SR261004097,2026-01-22,2026-03-07,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,3A,Ladies,WL
+SR261004098,2026-02-17,2026-03-07,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,General,WL
+SR261004099,2026-01-10,2026-03-07,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,WL
+SR261004100,2026-01-28,2026-03-07,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,SL,General,Confirmed
+SR261004101,2026-02-07,2026-03-07,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261004102,2026-01-12,2026-03-07,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261004103,2026-02-23,2026-03-07,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,Ladies,Confirmed
+SR261004104,2026-02-18,2026-03-07,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,2A,General,Confirmed
+SR261004105,2026-01-08,2026-03-07,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,SL,General,Cancelled
+SR261004106,2026-01-07,2026-03-07,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,3A,General,WL
+SR261004107,2026-01-28,2026-03-07,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261004108,2026-01-28,2026-03-07,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,SL,General,Cancelled
+SR261004109,2026-01-15,2026-03-07,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,3A,General,RAC
+SR261004110,2026-03-06,2026-03-07,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,2A,General,WL
+SR261004111,2026-03-03,2026-03-07,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,  madurai ,Tamil Nadu,3A,General,RAC
+SR261004112,2026-03-05,2026-03-07,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,3A,Tatkal,WL
+SR261004113,2026-03-01,2026-03-07,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,3A,Ladies,WL
+SR261004114,2026-02-10,2026-03-07,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,General,Confirmed
+SR261004115,2026-03-05,2026-03-07,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,SL,Tatkal,Cancelled
+SR261004116,2026-01-16,2026-03-07,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,2A,General,Confirmed
+SR261004117,2026-02-02,2026-03-07,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,3A,General,Confirmed
+SR261004118,2026-01-18,2026-03-07,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,SL,General,WL
+SR261004119,2026-02-09,2026-03-07,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,3A,general,Cancelled
+SR261004120,2026-01-12,2026-03-08,16177,Rockfort Express,Chennai Egmore,  tiruchirappalli ,Tamil Nadu,3A,General,Confirmed
+SR261004121,2026-02-23,2026-03-08,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261004122,2026-02-18,2026-03-08,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,General,Confirmed
+SR261004123,2026-02-28,2026-03-08,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,Ladies,Cancelled
+SR261004124,2026-01-14,2026-03-08,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,3A,General,Confirmed
+SR261004125,2026-02-16,2026-03-08,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,CC,General,Confirmed
+SR261004126,2026-03-06,2026-03-08,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,2A,Tatkal,WL
+SR261004127,2026-03-02,2026-03-08,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,Ladies,Confirmed
+SR261004128,2026-02-21,2026-03-08,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,CC,General,Confirmed
+SR261004129,2026-01-26,2026-03-08,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,2A,General,Confirmed
+SR261004130,2026-02-07,2026-03-08,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,3A,General,Confirmed
+SR261004131,2026-02-13,2026-03-08,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,2A,General,Confirmed
+SR261004132,2026-03-05,2026-03-08,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,SL,General,Confirmed
+SR261004133,2026-01-10,2026-03-08,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,Ladies,Cancelled
+SR261004134,2026-03-08,2026-03-08,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,2A,Tatkal,RAC
+SR261004135,2026-01-14,2026-03-08,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,SL,Ladies,RAC
+SR261004136,2026-01-29,2026-03-08,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,2A,General,Cancelled
+SR261004137,2026-02-27,2026-03-08,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,SL,General,Confirmed
+SR261004138,2026-03-06,2026-03-08,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,SL,Tatkal,RAC
+SR261004139,2026-01-16,2026-03-08,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,SL,General,Confirmed
+SR261004140,2026-01-22,2026-03-08,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,3A,General,RAC
+SR261004141,2026-03-07,2026-03-08,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,  kochi ,Kerala,SL,General,Confirmed
+SR261004142,2026-02-11,2026-03-08,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,WL
+SR261004143,2026-03-07,2026-03-08,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,Tatkal,Confirmed
+SR261004144,2026-02-22,2026-03-08,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,General,WL
+SR261004145,2026-03-08,2026-03-08,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,3A,Tatkal,Cancelled
+SR261004146,2026-03-07,2026-03-08,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,3A,Tatkal,RAC
+SR261004147,2026-02-28,2026-03-08,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,2A,General,Cancelled
+SR261004148,2026-02-02,2026-03-08,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,2A,General,Confirmed
+SR261004149,2026-01-26,2026-03-08,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,CC,General,Confirmed
+SR261004150,2026-03-08,2026-03-08,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,2A,Tatkal,Confirmed
+SR261004151,2026-02-04,2026-03-08,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,General,Confirmed
+SR261004152,2026-03-03,2026-03-08,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,General,Confirmed
+SR261004153,2026-01-19,2026-03-08,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,3A,General,Confirmed
+SR261004154,2026-02-05,2026-03-08,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,SL,General,RAC
+SR261004155,2026-01-15,2026-03-08,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,SL,Ladies,Confirmed
+SR261004156,2026-03-08,2026-03-08,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,SL,Tatkal,WL
+SR261004157,2026-03-06,2026-03-08,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,2A,Tatkal,Confirmed
+SR261004158,2026-01-28,2026-03-08,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,2A,General,WL
+SR261004159,2026-01-25,2026-03-08,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,SL,General,Confirmed
+SR261004160,2026-02-12,2026-03-08,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,SL,General,Confirmed
+SR261004161,2026-02-07,2026-03-08,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,WL
+SR261004162,2026-01-20,2026-03-08,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,SL,General,Confirmed
+SR261004163,2026-03-06,2026-03-08,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,SL,Tatkal,RAC
+SR261004164,2026-02-28,2026-03-08,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,2A,General,Confirmed
+SR261004165,2026-02-25,2026-03-08,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,CC,General,Confirmed
+SR261004166,2026-01-19,2026-03-08,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,SL,General,Cancelled
+SR261004167,2026-01-22,2026-03-08,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,General,RAC
+SR261004168,2026-03-08,2026-03-08,12631,Nellai Superfast Express,Chennai Egmore,  tirunelveli ,Tamil Nadu,SL,Tatkal,WL
+SR261004169,2026-03-04,2026-03-08,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,SL,General,Confirmed
+SR261004170,2026-02-08,2026-03-08,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,3A,General,Confirmed
+SR261004171,2026-03-02,2026-03-08,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,SL,General,RAC
+SR261004172,2026-03-07,2026-03-08,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,Ladies,WL
+SR261004173,2026-02-18,2026-03-08,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,CC,General,Cancelled
+SR261004174,2026-02-26,2026-03-08,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,Ladies,Cancelled
+SR261004175,2026-01-24,2026-03-08,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,1A,General,Confirmed
+SR261004176,2026-02-04,2026-03-08,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,CC,General,Confirmed
+SR261004177,2026-01-10,2026-03-08,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,2A,General,Confirmed
+SR261004178,2026-01-19,2026-03-08,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,1A,General,WL
+SR261004179,2026-02-03,2026-03-08,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261004180,2026-01-24,2026-03-08,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,2A,General,Confirmed
+SR261004181,2026-02-25,2026-03-08,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,3A,General,Confirmed
+SR261004182,2026-02-17,2026-03-08,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,2A,General,Confirmed
+SR261004183,2026-02-13,2026-03-08,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,3A,General,WL
+SR261004184,2026-02-05,2026-03-08,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,1A,Ladies,Confirmed
+SR261004185,2026-02-23,2026-03-08,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,2A,General,Confirmed
+SR261004186,2026-01-18,2026-03-08,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,General,Confirmed
+SR261004187,2026-02-15,2026-03-08,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,SL,General,Confirmed
+SR261004188,2026-01-08,2026-03-08,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,SL,Ladies,Confirmed
+SR261004189,2026-03-06,2026-03-08,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,Tatkal,Confirmed
+SR261004190,2026-01-23,2026-03-08,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,2A,General,Confirmed
+SR261004191,2026-02-28,2026-03-08,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,WL
+SR261004192,2026-02-24,2026-03-08,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,General,Confirmed
+SR261004193,2026-03-06,2026-03-08,12675,Kovai Superfast Express,Chennai Central,Coimbatore,Tamil Nadu,CC,General,Confirmed
+SR261004194,2026-01-21,2026-03-08,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,3A,General,RAC
+SR261004195,2026-02-27,2026-03-08,16855,Puducherry - Mangaluru Central Express,Puducherry,  kozhikode ,Kerala,SL,General,Confirmed
+SR261004196,2026-01-25,2026-03-08,16115,Chennai Egmore - Puducherry Express,Chennai Egmore,Puducherry,Puducherry,CC,Ladies,Confirmed
+SR261004197,2026-03-02,2026-03-08,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,2A,General,Confirmed
+SR261004198,2026-03-08,2026-03-08,16855,Puducherry - Mangaluru Central Express,Puducherry,Kozhikode,Kerala,SL,Tatkal,Cancelled
+SR261004199,2026-01-25,2026-03-08,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,2A,General,Confirmed
+SR261004200,2026-03-07,2026-03-08,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,2A,General,Confirmed
+SR261004201,2026-01-10,2026-03-08,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,3A,Ladies,Confirmed
+SR261004202,2026-01-20,2026-03-08,12623,Chennai - Thiruvananthapuram Mail,Chennai Central,Thiruvananthapuram,Kerala,3A,General,RAC
+SR261004203,2026-03-07,2026-03-08,16177,Rockfort Express,Chennai Egmore,Tiruchirappalli,Tamil Nadu,SL,General,Confirmed
+SR261004204,2026-03-05,2026-03-08,12631,Nellai Superfast Express,Chennai Egmore,Tirunelveli,Tamil Nadu,SL,General,Confirmed
+SR261004205,2026-02-25,2026-03-08,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,2A,General,WL
+SR261004206,2026-02-11,2026-03-08,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,2A,Ladies,RAC
+SR261004207,2026-02-17,2026-03-08,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,CC,General,WL
+SR261004208,2026-03-06,2026-03-08,12693,Pearl City Superfast Express,Chennai Egmore,Thoothukudi,Tamil Nadu,SL,General,WL
+SR261004209,2026-03-07,2026-03-08,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,3A,General,RAC
+SR261004210,2026-02-21,2026-03-08,16861,Puducherry - Kanniyakumari Express,Puducherry,Kanniyakumari,Tamil Nadu,SL,General,Confirmed
+SR261004211,2026-03-02,2026-03-08,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261004212,2026-01-18,2026-03-08,16604,Thiruvananthapuram - Mangaluru Malabar Express,Thiruvananthapuram,Kochi,Kerala,2A,General,RAC
+SR261004213,2026-01-17,2026-03-08,12244,Coimbatore - Chennai Central Shatabdi,Coimbatore,Chennai Central,Tamil Nadu,CC,General,Confirmed
+SR261004214,2026-02-12,2026-03-08,12635,Vaigai Superfast Express,Chennai Egmore,Madurai,Tamil Nadu,2A,General,Confirmed
+SR261004215,2026-02-19,2026-03-08,16343,Thiruvananthapuram - Madurai Amrita Express,Thiruvananthapuram,Madurai,Tamil Nadu,SL,General,RAC
